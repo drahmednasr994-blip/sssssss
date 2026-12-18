@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "قوم صلّي",
+  "short_name": "قوم صلّي",
+  "description": "رفيقك للذكر والصلاة على النبي ﷺ ومواقيت الصلاة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f7f2",
+  "theme_color": "#14532d",
+  "icons": [{"src":"icon.png","sizes":"447x447","type":"image/png","purpose":"any maskable"}]
+}
